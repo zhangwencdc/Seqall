@@ -1,0 +1,4 @@
+# One id per line. Accepts BioSample / BioProject / SRA run accessions.
+SAMN12345678
+PRJNA987654
+SRR23456789

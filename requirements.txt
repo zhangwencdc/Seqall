@@ -1,0 +1,6 @@
+# Seqall has no hard third-party dependencies (standard library only).
+# Optional tools are detected/installed at runtime via 'seqall env --install':
+#   - ncbi-datasets-cli  (genome 'datasets' channel)
+#   - sra-tools          (prefetch, fasterq-dump; 'sra-tools' channel)
+#   - curl               (fast resumable downloads)
+#   - aspera-cli         (optional high-speed ascp)

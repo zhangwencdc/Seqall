@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.part
+seqall_state.json
+seqall_report*
+*.zip
+*.sra
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+*.bak
+gui/out/
+.seqall_gui.properties
+.seqall_write_test
+.pytest_cache/
